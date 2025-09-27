@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* --- Reset & Base Styles --- */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #f5f5f5;
+            color: #333;
+        }
+        
+        header {
+            background: #1a1a1a;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        header h1 {
+            font-size: 1.5rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ff9800;
+        }
+        /* --- Hero Section --- */
+        
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .hero img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        /* --- Skills Section --- */
+        
+        .skills {
+            background: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .skills h3 {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .skill {
+            background: #ff9800;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+        /* --- Projects Section --- */
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+        
+        .projects h3 {
+            grid-column: 1/-1;
+            text-align: center;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        /* --- Contact Section --- */
+        
+        .contact {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        .contact h3 {
+            margin-bottom: 20px;
+        }
+        
+        .contact-box {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            color: #333;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            text-align: left;
+        }
+        
+        .contact-box label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+        
+        .contact-box input,
+        .contact-box textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        
+        .contact-box button {
+            background: #ff9800;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .contact-box button:hover {
+            background: #e68a00;
+        }
+        /* --- Responsive --- */
+        
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav a {
+                margin: 10px;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav>
+            <a href="#skills">Skills</a>
+            <a href="#school">school</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero with Photo -->
+    <section class="hero">
+        <img src="Rajaguru.jpg" alt=" Rajaguru.jpg ">
+        <h2>Hello, I'm S.Rajaguru</h2>
+        <p>Welcome to my portfolio! I'm a [website creator] passionate about creating beautiful and functional websites.</p>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id=" skills " class="skills ">
+        <h3>My Skills</h3>
+        <div class="skill-list ">
+            <span class="skill ">HTML</span>
+            <span class="skill ">CSS</span>
+            <span class="skill ">C</span>
+            <span class="skill ">C++</span>
+
+        </div>
+    </section>
+    <!--school section-->
+    <section id="school" class="school">
+        <h3>school</h3>
+        <div class="school">
+            <p>Thiru R.V.memorial girls higher secondary school</p>
+            <p>college:V.P.M.M. arts and sciece college70%</p>
+        </div>
+    </section>
+    <!-- Projects Section -->
+    <section id="projects " class="projects ">
+        <h3>Projects</h3>
+        <div class="project-card ">
+            <img src="https://html.jpeg " alt="html.jpeg ">
+            <h4>Project One</h4>
+            <p>This tutorial has taught you have to use html to create your own web site.Html is the universal markup language for the web.Html lets you format txt and graphics,create links input forms,frames and tables,etc and save it all in a text file
+                that any browse can read and display</p>
+        </div>
+        <div class="project-card ">
+            <img src="https://css.jpeg" alt="css.jpeg ">
+            <h4>Project Two</h4>
+            <p>CSS stands for cascading style sheet .css describes how html elements are to be displayed on screen ,paper or in other media.css saves a lot of work it can control the layout of multiple web page all at onee.external stylesheet are stored
+                in css files</p>
+        </div>
+        <div class="project-card ">
+            <img src="https://mutual fund.jpeg " alt="mutual fumd.jpeg ">
+            <h4>Project Three</h4>
+            <p>Mutual funds are often categorized by their inversment.equity funds:primarily in stack .fixed income fundsinvest in bonds and other debt instrument.moneymarket funds:invest in short-term,low-risk securities</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact " class="contact ">
+        <h3>Contact Me</h3>
+        <div class="contact-box ">
+            <form action="mailto:your@email.com " method="post " encty pe="text/plain ">
+                <label for="name ">name</label>
+                <input type="text " id="Rajaguru" name="ajaguru " placeholder="Rajaguru " required>
+
+                <label for="email ">Your Email</label>
+                <input type="email " id="priyaguru73136@gmail.com " name="priyaguru73136@gmail.com " placeholder="priyaguru73136@gmail.com" required>
+
+                <label for="message ">Message</label>
+                <textarea id="message " name="9159592642 " rows="4 " placeholder="9159592642 " required></textarea>
+
+                <button type="submit ">Send</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+
+</html>
